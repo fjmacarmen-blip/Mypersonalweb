@@ -1,0 +1,14 @@
+# Artefactos de build y basura local
+IMAGES/node_modules/
+IMAGES/photo_240.png
+IMAGES/photo_240_base64.txt
+IMAGES/photo_base64.txt
+_build_dashboard_import.py
+import_dashboard_*.json
+patch_nuevas_*.json
+backup.json
+
+# Heredocs mal cerrados y similares
+/1
+/`-
+/e.anecdota*

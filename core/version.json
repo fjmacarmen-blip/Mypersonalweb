@@ -1,16 +1,18 @@
 {
-  "version": "1.1.0",
-  "date": "2026-06-17",
-  "tag": "v1.1",
-  "title": "OTE B2 Oxford + Bachiller + badge de versión",
+  "version": "1.3.0",
+  "date": "2026-12-30",
+  "tag": "v1.3",
+  "title": "Limpieza + mirror a Drive + regla replicación al PC",
   "highlights": [
-    "Añadido Oxford Test of English Advanced B2 (Cert. 1085450, Jun.2026) al CV y al Profile-Master",
-    "Incorporado Título de Bachiller (Registro 10497, Oct.2025) como base académica oficial",
-    "Idiomas actualizado: Inglés C1 funcional (Speaking C1 · Listening C1 · Reading B2 · Writing B2)",
-    "Badge de versión visible en todas las páginas principales"
+    "Limpieza de artefactos en working tree (heredocs fallidos, basura)",
+    ".gitignore añadido para node_modules, builds temporales y backups",
+    "Mirror establecido en G:\\Mi unidad\\BUSQUEDA EMPLEO\\Mypersonalweb (copia espejo del repo)",
+    "Regla: todo lo hecho fuera del PC debe replicarse al PC canónico cuanto antes"
   ],
   "changelog_url": "https://github.com/fjmacarmen-blip/Mypersonalweb",
   "history": [
+    { "v": "1.3.0", "d": "2026-12-30", "t": "Limpieza + mirror Drive + regla replicación PC" },
+    { "v": "1.2.0", "d": "2026-12-19", "t": "Experiencia 2026 (Octavio, TME) + C1 Oxford en todos los perfiles" },
     { "v": "1.1.0", "d": "2026-06-17", "t": "OTE B2 + Bachiller + badge versión" },
     { "v": "1.0.0", "d": "2026-06-08", "t": "Dashboard candidaturas + Profile-Master inicial" }
   ]
